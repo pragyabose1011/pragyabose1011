@@ -25,14 +25,6 @@ turning prototypes into reliable systems.
 
 ---
 
-## 💡 Engineering Mindset
-- Bias toward clean, maintainable code
-- Strong debugging and system-level thinking
-- Comfortable owning features end-to-end
-- Continuous learner, fast adapter
-
----
-
 ## 📌 Currently
 - Strengthening ML foundations and system design skills
 - Building and refining production-ready applications
