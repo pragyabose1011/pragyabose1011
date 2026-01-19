@@ -1,16 +1,42 @@
-## Hi there 👋
+## Hi, I’m Pragya 👋
 
-<!--
-**pragyabose1011/pragyabose1011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year **Computer Science Engineering** student with a strong focus on
+**machine learning systems, backend development, and applied problem-solving**.
 
-Here are some ideas to get you started:
+I enjoy working at the intersection of **models, code, and deployment** —
+turning prototypes into reliable systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 Areas of Focus
+- Computer Vision & Deep Learning
+- Data Structures and Algorithms
+- Backend Engineering & API design
+- Model deployment and performance optimization
+- Data analysis and decision-driven metrics
+
+---
+
+## 🛠 Technical Toolkit
+**Languages:** Python, JavaScript  
+**ML / DL:** PyTorch, YOLO, OpenCV  
+**Backend:** Flask, REST APIs, MongoDB  
+**Dev & Ops:** Git, Docker, Linux, Cloud platforms  
+
+---
+
+## 💡 Engineering Mindset
+- Bias toward clean, maintainable code
+- Strong debugging and system-level thinking
+- Comfortable owning features end-to-end
+- Continuous learner, fast adapter
+
+---
+
+## 📌 Currently
+- Strengthening ML foundations and system design skills
+- Building and refining production-ready applications
+
+📫 **Connect**
+- GitHub: https://github.com/pragyabose1011  
+- LinkedIn: https://www.linkedin.com/in/pragya-bose-7ab02a28b/
