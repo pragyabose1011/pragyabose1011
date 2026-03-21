@@ -1,34 +1,35 @@
-## Hi, I’m Pragya 👋
+# Hey, I'm Pragya 👋
 
-Final-year **Computer Science Engineering** student with a strong focus on
-**machine learning systems, backend development, and applied problem-solving**.
+Final-year CS student who spends most of her time making models actually work in the real world — not just in notebooks.
 
-I enjoy working at the intersection of **models, code, and deployment** —
-turning prototypes into reliable systems.
+I'm drawn to the messy, interesting gap between "it works on my machine" and "it works in production." That usually means a lot of PyTorch, Flask, Docker, and figuring out why the latency is 3x worse than expected.
 
----
-
-## 🧠 Areas of Focus
-- Computer Vision & Deep Learning
-- Data Structures and Algorithms
-- Backend Engineering & API design
-- Model deployment and performance optimization
-- Data analysis and decision-driven metrics
+More recently I've been getting into distributed backend systems — building event-driven pipelines with Kafka, caching with Redis, and putting Spring Boot to work for heavier backend lifting. It's a different muscle than ML work, but the obsession with performance and reliability is the same.
 
 ---
 
-## 🛠 Technical Toolkit
-**Languages:** Python, JavaScript  
-**ML / DL:** PyTorch, YOLO, OpenCV  
-**Backend:** Flask, REST APIs, MongoDB  
-**Dev & Ops:** Git, Docker, Linux, Cloud platforms  
+## What I'm into
+
+Lately I've been deep in **computer vision** (YOLO, OpenCV) and building backend systems that can serve ML predictions reliably. I care a lot about things like API design, response times, and not breaking things when you scale.
+
+On the side, I keep sharpening my DSA and system design — partly because I enjoy it, mostly because I want to build things that don't fall apart.
 
 ---
 
-## 📌 Currently
-- Strengthening ML foundations and system design skills
-- Building and refining production-ready applications
+## Stack
 
-📫 **Connect**
-- GitHub: https://github.com/pragyabose1011  
-- LinkedIn: https://www.linkedin.com/in/pragya-bose-7ab02a28b/
+`Python` `Java` `JavaScript` `PyTorch` `YOLO` `OpenCV` `Flask` `Spring Boot` `Kafka` `Redis` `Apache` `MongoDB` `Docker` `Linux` `REST APIs`
+
+---
+
+## Right now
+
+- Building event-driven and distributed systems alongside ML work
+- Turning a few side projects into things I'd actually put in front of users
+
+---
+
+## Find me here
+
+- GitHub: [pragyabose1011](https://github.com/pragyabose1011)
+- LinkedIn: [Pragya Bose](https://www.linkedin.com/in/pragya-bose-7ab02a28b/)
